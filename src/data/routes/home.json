@@ -1,0 +1,59 @@
+{
+    "__mock": {
+        "mode": "success"
+    },
+    "page": {
+        "title": "K-Glow AI Search",
+        "subtitle": "원하는 무드 · 피부 상태를 자연어로 입력하세요"
+    },
+    "view": {
+        "exampleChips": [
+            "글로우 피부",
+            "무향 스킨케어",
+            "진정 앰플",
+            "쿨톤 쿠션",
+            "립 틴트",
+            "수분 크림"
+        ],
+        "exampleSentences": [
+            "하루종일 촉촉한데 끈적이지 않는 선크림 있나요",
+            "쿨톤에 어울리는 봄 립 추천해줘",
+            "민감 피부인데 레티놀 써도 되는 세럼"
+        ],
+        "trendTags": [
+            "#글로우",
+            "#수분충전",
+            "#무향",
+            "#진정",
+            "#쿨톤"
+        ],
+        "recentSearches": [
+            {
+                "query": "글로우 세럼",
+                "created_at": "2026-02-24T10:30:00Z"
+            },
+            {
+                "query": "쿨톤 쿠션 파운데이션",
+                "created_at": "2026-02-23T14:00:00Z"
+            },
+            {
+                "query": "무향 수분크림",
+                "created_at": "2026-02-22T09:15:00Z"
+            }
+        ]
+    },
+    "actions": {
+        "searchSubmit": {
+            "navigateTo": "/search?q={query}"
+        },
+        "chipClick": {
+            "navigateTo": "/search?q={chip}"
+        },
+        "sentenceClick": {
+            "navigateTo": "/search?q={sentence}"
+        },
+        "recentSearchClick": {
+            "navigateTo": "/search?q={query}"
+        }
+    }
+}

@@ -1,0 +1,178 @@
+{
+    "__mock": {
+        "mode": "success",
+        "delay_ms": 800
+    },
+    "products": {
+        "p001": {
+            "id": "p001",
+            "name": "그린티 씨드 세럼",
+            "brand": "이니스프리",
+            "category": "skincare",
+            "price_band": "1-3만",
+            "finish": "글로우",
+            "tone_fit": "any",
+            "tags": [
+                "수분충전",
+                "글로우",
+                "진정",
+                "산뜻한"
+            ],
+            "ingredients_top": [
+                "녹차추출물",
+                "히알루론산",
+                "판테놀"
+            ],
+            "ingredients_caution": [],
+            "texture_desc": "산뜻하게 흡수되며 끈적임 없이 수분을 채워줍니다.",
+            "explain_short": "녹차 추출물이 항산화 작용을 하며 수분 세럼 중 가성비가 뛰어납니다.",
+            "image_url": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=320",
+            "similar_ids": [
+                "p002",
+                "p003",
+                "p004"
+            ]
+        },
+        "p002": {
+            "id": "p002",
+            "name": "워터뱅크 블루 히알루론 세럼",
+            "brand": "라네즈",
+            "category": "skincare",
+            "price_band": "3-5만",
+            "finish": "글로우",
+            "tone_fit": "any",
+            "tags": [
+                "수분폭탄",
+                "글로우",
+                "히알루론산"
+            ],
+            "ingredients_top": [
+                "히알루론산",
+                "글리세린",
+                "나이아신아마이드"
+            ],
+            "ingredients_caution": [],
+            "texture_desc": "물처럼 가볍고 즉각적인 수분 공급으로 피부 장벽을 강화합니다.",
+            "explain_short": "5중 히알루론산 복합체로 피부 깊숙이 수분을 공급합니다.",
+            "image_url": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?auto=format&fit=crop&q=80&w=320",
+            "similar_ids": [
+                "p001",
+                "p003"
+            ]
+        },
+        "p003": {
+            "id": "p003",
+            "name": "비타C 브라이트닝 앰플",
+            "brand": "some by mi",
+            "category": "skincare",
+            "price_band": "1-3만",
+            "finish": "새틴",
+            "tone_fit": "any",
+            "tags": [
+                "글로우",
+                "미백",
+                "비타민C",
+                "탄력"
+            ],
+            "ingredients_top": [
+                "비타민C 유도체",
+                "나이아신아마이드",
+                "알부틴"
+            ],
+            "ingredients_caution": [
+                "향료"
+            ],
+            "texture_desc": "가벼운 에센스 타입으로 흡수가 빠르고 밝은 피부 표현에 효과적입니다.",
+            "explain_short": "비타민C 유도체로 잡티를 개선하고 글로우 피부를 완성합니다.",
+            "image_url": "https://images.unsplash.com/photo-1599305090598-fe179d501227?auto=format&fit=crop&q=80&w=320",
+            "similar_ids": [
+                "p001",
+                "p002"
+            ]
+        },
+        "p004": {
+            "id": "p004",
+            "name": "세라마이드 나이트 크림",
+            "brand": "닥터자르트",
+            "category": "skincare",
+            "price_band": "5만+",
+            "finish": "크리미",
+            "tone_fit": "any",
+            "tags": [
+                "진정",
+                "수면팩",
+                "세라마이드",
+                "장벽강화"
+            ],
+            "ingredients_top": [
+                "세라마이드",
+                "판테놀",
+                "스쿠알란"
+            ],
+            "ingredients_caution": [],
+            "texture_desc": "풍부하고 영양감 있는 크림으로 수면 중 피부 장벽을 회복시킵니다.",
+            "explain_short": "5가지 세라마이드로 손상된 피부 장벽을 빠르게 회복합니다.",
+            "image_url": "https://images.unsplash.com/photo-1556228578-8d00bf755f1f?auto=format&fit=crop&q=80&w=320",
+            "similar_ids": [
+                "p001"
+            ]
+        },
+        "p005": {
+            "id": "p005",
+            "name": "쿠션 파운데이션 N23",
+            "brand": "클리오",
+            "category": "base",
+            "price_band": "3-5만",
+            "finish": "새틴",
+            "tone_fit": "cool",
+            "tags": [
+                "쿨톤",
+                "커버력",
+                "지속력",
+                "글로우"
+            ],
+            "ingredients_top": [
+                "티타늄디옥사이드",
+                "징크옥사이드"
+            ],
+            "ingredients_caution": [
+                "향료"
+            ],
+            "texture_desc": "가볍게 발리며 오래 지속되는 쿠션 타입.",
+            "explain_short": "쿨톤 피부에 최적화된 N23 쉐이드로 자연스러운 커버를 제공합니다.",
+            "image_url": "https://images.unsplash.com/photo-1512496015851-a1c8da7bca6f?auto=format&fit=crop&q=80&w=320",
+            "similar_ids": [
+                "p002"
+            ]
+        }
+    },
+    "view": {
+        "savedProductIds": [
+            "p002"
+        ],
+        "categoryLabels": {
+            "skincare": "스킨케어",
+            "base": "베이스",
+            "lip": "립",
+            "eye": "아이",
+            "suncare": "선케어"
+        }
+    },
+    "actions": {
+        "saveToggle": {
+            "description": "savedProductIds 배열에 id 추가/제거"
+        },
+        "share": {
+            "description": "navigator.clipboard → toast '링크가 복사되었습니다'"
+        },
+        "toggleIngredients": {
+            "description": "showIngredients 불리언 토글"
+        },
+        "openPayment": {
+            "description": "PaymentModal open=true"
+        },
+        "clickSimilar": {
+            "description": "navigate('/p/{similar.id}')"
+        }
+    }
+}

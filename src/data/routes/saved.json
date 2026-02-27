@@ -1,0 +1,102 @@
+{
+    "__mock": {
+        "mode": "success",
+        "delay_ms": 500
+    },
+    "view": {
+        "savedProducts": [
+            {
+                "id": "p001",
+                "name": "그린티 씨드 세럼",
+                "brand": "이니스프리",
+                "category": "skincare",
+                "price_band": "1-3만",
+                "finish": "글로우",
+                "tone_fit": "any",
+                "tags": [
+                    "수분충전",
+                    "글로우",
+                    "진정",
+                    "산뜻한"
+                ],
+                "ingredients_top": [
+                    "녹차추출물",
+                    "히알루론산",
+                    "판테놀"
+                ],
+                "ingredients_caution": [],
+                "texture_desc": "산뜻하게 흡수되며 끈적임 없이 수분을 채워줍니다.",
+                "explain_short": "녹차 추출물이 항산화 작용을 하며 수분 세럼 중 가성비가 뛰어납니다.",
+                "image_url": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&q=80&w=200",
+                "similar_ids": [
+                    "p002"
+                ]
+            },
+            {
+                "id": "p002",
+                "name": "워터뱅크 블루 히알루론 세럼",
+                "brand": "라네즈",
+                "category": "skincare",
+                "price_band": "3-5만",
+                "finish": "글로우",
+                "tone_fit": "any",
+                "tags": [
+                    "수분폭탄",
+                    "글로우",
+                    "히알루론산"
+                ],
+                "ingredients_top": [
+                    "히알루론산",
+                    "글리세린",
+                    "나이아신아마이드"
+                ],
+                "ingredients_caution": [],
+                "texture_desc": "물처럼 가볍고 즉각적인 수분 공급.",
+                "explain_short": "5중 히알루론산 복합체로 피부 깊숙이 수분을 공급합니다.",
+                "image_url": "https://images.unsplash.com/photo-1629198688000-71f23e745b6e?auto=format&fit=crop&q=80&w=200",
+                "similar_ids": [
+                    "p001"
+                ]
+            },
+            {
+                "id": "p005",
+                "name": "쿠션 파운데이션 N23",
+                "brand": "클리오",
+                "category": "base",
+                "price_band": "3-5만",
+                "finish": "새틴",
+                "tone_fit": "cool",
+                "tags": [
+                    "쿨톤",
+                    "커버력",
+                    "지속력"
+                ],
+                "ingredients_top": [
+                    "티타늄디옥사이드",
+                    "징크옥사이드"
+                ],
+                "ingredients_caution": [
+                    "향료"
+                ],
+                "texture_desc": "가볍게 발리며 오래 지속되는 쿠션 타입.",
+                "explain_short": "쿨톤 피부에 최적화된 N23 쉐이드.",
+                "image_url": "https://images.unsplash.com/photo-1512496015851-a1c8da7bca6f?auto=format&fit=crop&q=80&w=200",
+                "similar_ids": []
+            }
+        ]
+    },
+    "actions": {
+        "saveToggle": {
+            "description": "savedProducts 배열에서 해당 id 항목 제거 (로컬)"
+        },
+        "compareSelect": {
+            "description": "selected 배열에 id 추가/제거 (max 3개)"
+        },
+        "openCompare": {
+            "description": "compareOpen = true"
+        },
+        "closeCompare": {
+            "description": "compareOpen = false"
+        }
+    }
+}
